@@ -2,7 +2,7 @@ hummingbird.startHummingbird()
 hummingbird.setTriLED(
 TwoPort.One,
 100,
-0,
+2,
 0
 )
 basic.forever(function () {
